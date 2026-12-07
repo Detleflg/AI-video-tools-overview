@@ -1,0 +1,6 @@
+{
+  "name": "AI Video Landschap Matrix",
+  "description": "Een interactieve matrix en vergelijkingstool voor het AI Video Landschap in juni 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
